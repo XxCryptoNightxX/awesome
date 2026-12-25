@@ -1,3 +1,7 @@
+> Personal fork: [suggested starting shortlist](PERSONAL-START.md). The upstream Awesome directory follows unchanged below.
+
+---
+
 <div align="center">
 	<img width="500" height="350" src="media/logo.svg" alt="Awesome">
 	<br>
